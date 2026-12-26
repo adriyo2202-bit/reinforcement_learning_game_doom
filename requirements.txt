@@ -1,0 +1,6 @@
+gymnasium>=1.0
+numpy>=2.0
+opencv-python>=4.10
+stable-baselines3>=2.4
+torch>=2.2
+vizdoom>=1.2
