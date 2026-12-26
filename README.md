@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Doom AI (PPO + ViZDoom)
 
 A small reinforcement learning project where a PPO agent learns to play Doom's `VizdoomBasic-v1` scenario straight from screen pixels. Built with `vizdoom`, `gymnasium`, `stable-baselines3`, and OpenCV.
@@ -77,3 +78,6 @@ By default this runs for 40,000 timesteps total, pauses every 10,000 steps to po
 - Running ViZDoom generates a local `_vizdoom.ini` file with your system paths. It is listed in `.gitignore` so it won't be committed.
 - If OpenCV can't open a window on a headless machine, training still works, just remove the `watch(...)` calls in `train_doom.py`.
 - To train longer, change `TOTAL_STEPS` at the top of `train_doom.py`.
+=======
+# reinforcement_learning_game_doom
+>>>>>>> f856defae725c04072c84901a4876dcd570dbff5
